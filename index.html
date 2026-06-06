@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Feliz Aniversário Camila 💖</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:#ffeef5;
+}
+
+/* TELAS */
+
+.tela{
+    display:none;
+    width:100%;
+    height:100vh;
+}
+
+.ativa{
+    display:flex;
+}
+
+/* CRONÔMETRO */
+
+#tela1{
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(180deg,#ffe4ee,#ffd7e7);
+    padding:20px;
+}
+
+#tela1 h1{
+    color:#c04d82;
+    margin-bottom:20px;
+}
+
+#contador{
+    font-size:3rem;
+    font-weight:bold;
+    color:#a63c70;
+}
+
+.subtexto{
+    margin-top:15px;
+    color:#666;
+}
+
+/* VÍDEO */
+
+#tela2{
+    position:relative;
+    overflow:hidden;
+}
+
+#videoIntro{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.25);
+}
+
+.conteudo-video{
+    position:relative;
+    z-index:2;
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    padding-bottom:50px;
+}
+
+.botao{
+    padding:16px 35px;
+    border:none;
+    border-radius:40px;
+    background:white;
+    color:#c04d82;
+    font-size:1.1rem;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+</style>
+</head>
+<body>
+
+<!-- CRONÔMETRO -->
+
+<div class="tela ativa" id="tela1">
+
+    <h1>💖 Uma surpresa está esperando por você 💖</h1>
+
+    <div id="contador">00:00:00</div>
+
+    <p class="subtexto">
+        Volte quando o contador chegar ao fim...
+    </p>
+
+</div>
+
+<!-- VÍDEO -->
+
+<div class="tela" id="tela2">
+
+    <video
+    id="videoIntro"
+    autoplay
+    muted
+    loop
+    playsinline>
+
+        <source src="Rosa e Branco Delicado Aniversário Vídeo Vertical.mp4" type="video/mp4">
+
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="conteudo-video">
+
+        <button class="botao" onclick="abrirCaixa()">
+            💌 Abrir minhas cartas
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+/* DATA DO ANIVERSÁRIO */
+
+const dataAniversario =
+new Date("2026-06-06T00:00:00");
+
+/* MOSTRAR VÍDEO */
+
+function mostrarVideo(){
+
+    document.getElementById("tela1")
+    .classList.remove("ativa");
+
+    document.getElementById("tela2")
+    .classList.add("ativa");
+
+}
+
+/* CRONÔMETRO */
+
+function atualizarContador(){
+
+    const agora = new Date();
+
+    const diferenca =
+    dataAniversario - agora;
+
+    if(diferenca <= 0){
+
+        mostrarVideo();
+        return;
+
+    }
+
+    const horas =
+    Math.floor(
+        (diferenca %
+        (1000*60*60*24))
+        /
+        (1000*60*60)
+    );
+
+    const minutos =
+    Math.floor(
+        (diferenca %
+        (1000*60*60))
+        /
+        (1000*60)
+    );
+
+    const segundos =
+    Math.floor(
+        (diferenca %
+        (1000*60))
+        /
+        1000
+    );
+
+    document.getElementById("contador")
+    .innerHTML =
+    `${String(horas).padStart(2,'0')}:${String(minutos).padStart(2,'0')}:${String(segundos).padStart(2,'0')}`;
+
+}
+
+setInterval(atualizarContador,1000);
+
+atualizarContador();
+
+/* TECLA K PARA TESTAR */
+
+document.addEventListener("keydown",(e)=>{
+
+    if(e.key.toLowerCase()==="k"){
+
+        mostrarVideo();
+
+    }
+
+});
+
+/* ABRIR CAIXA */
+
+function abrirCaixa(){
+
+    window.location.href = "caixa.html";
+
+}
+
+</script>
+
+</body>
+</html>

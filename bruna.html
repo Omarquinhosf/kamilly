@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carta da Juh 💖</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:20px;
+
+    background:linear-gradient(180deg,#fff0f7,#ffddec);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.carta{
+    width:100%;
+    max-width:700px;
+
+    background:white;
+    padding:30px;
+
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+h1{
+    text-align:center;
+    color:#c04d82;
+    margin-bottom:25px;
+}
+
+/* POLAROID */
+.polaroid{
+    width:270px;
+    max-width:90%;
+    margin:0 auto 25px auto;
+
+    background:white;
+    padding:10px 10px 25px;
+
+    border-radius:8px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+    transform:rotate(2deg);
+}
+
+.polaroid img{
+    width:100%;
+    display:block;
+    border-radius:4px;
+}
+
+.polaroid p{
+    text-align:center;
+    margin-top:10px;
+    color:#666;
+    font-size:.9rem;
+}
+
+/* TEXTO */
+.texto{
+    color:#444;
+    line-height:1.9;
+    font-size:1.05rem;
+}
+
+.texto p{
+    margin-bottom:18px;
+}
+
+/* ASSINATURA */
+.assinatura{
+    margin-top:20px;
+    text-align:right;
+    color:#c04d82;
+    font-weight:bold;
+}
+
+/* BOTÃO */
+.botao{
+    width:100%;
+    margin-top:25px;
+
+    padding:15px;
+
+    border:none;
+    border-radius:15px;
+
+    background:#c04d82;
+    color:white;
+
+    font-size:1rem;
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+.botao:hover{
+    background:#aa3d6f;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="carta">
+
+<h1>💌 Carta da Juh</h1>
+
+<div class="polaroid">
+
+    <img src="WhatsAppJuh.jpeg" alt="Foto da Juh">
+
+    <p>💖 Um momento especial 💖</p>
+
+</div>
+
+<div class="texto">
+
+<p>Oi amor, aqui é a Jubs! 💖</p>
+
+<p>Finalmente 18 anossss! 🥳✨</p>
+
+<p>
+Hoje eu só quero te lembrar o quanto você é importante pra mim. Obrigada por sempre estar ao meu lado, me ouvir, me ajudar e me inspirar todos os dias. Você é uma pessoa incrível e eu tenho muito orgulho de quem você é e da mulher maravilhosa que está se tornando.
+</p>
+
+<p>
+Eu agradeço muito a Deus por ter colocado você na minha vida. Sua amizade é um dos presentes mais especiais que eu já recebi, e saber que tenho você comigo me faz sentir que nunca estarei sozinha.
+</p>
+
+<p>
+Que Deus abençoe muito a sua vida, realize todos os seus sonhos e te acompanhe em cada passo dessa nova fase. Você merece ser muito feliz.
+</p>
+
+<p>Te amo muito. 💖</p>
+
+<p>Feliz aniversário, amor... 🎂✨</p>
+
+<div class="assinatura">
+Com carinho,<br>
+Jubs 💌
+</div>
+
+</div>
+
+<button class="botao" onclick="voltar()">
+📮 Voltar para a caixa de correio
+</button>
+
+</div>
+
+<script>
+function voltar(){
+    localStorage.setItem("carta3","lida");
+    window.location.href = "caixa.html";
+}
+</script>
+
+</body>
+</html>

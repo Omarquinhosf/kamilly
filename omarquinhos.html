@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carta do Omarquinhos 💌</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:20px;
+
+    background:linear-gradient(180deg,#fff0f7,#ffddec);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.carta{
+    width:100%;
+    max-width:700px;
+
+    background:white;
+    padding:30px;
+
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+h1{
+    text-align:center;
+    color:#c04d82;
+    margin-bottom:25px;
+}
+
+/* POLAROID */
+.polaroid{
+    width:270px;
+    max-width:90%;
+    margin:0 auto 25px auto;
+
+    background:white;
+    padding:10px 10px 25px;
+
+    border-radius:8px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+    transform:rotate(-2deg);
+}
+
+.polaroid img{
+    width:100%;
+    display:block;
+    border-radius:4px;
+}
+
+.polaroid p{
+    text-align:center;
+    margin-top:10px;
+    color:#666;
+    font-size:.9rem;
+}
+
+/* TEXTO */
+.texto{
+    color:#444;
+    line-height:1.9;
+    font-size:1.05rem;
+}
+
+.texto p{
+    margin-bottom:18px;
+}
+
+/* ASSINATURA */
+.assinatura{
+    margin-top:20px;
+    text-align:right;
+    color:#c04d82;
+    font-weight:bold;
+    font-size:1rem;
+}
+
+/* BOTÃO */
+.botao{
+    width:100%;
+    margin-top:25px;
+
+    padding:15px;
+
+    border:none;
+    border-radius:15px;
+
+    background:#c04d82;
+    color:white;
+
+    font-size:1rem;
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+.botao:hover{
+    background:#aa3d6f;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="carta">
+
+<h1>💌 Carta do Omarquinhos</h1>
+
+<div class="polaroid">
+
+    <img src="WhatsApp m.jpeg" alt="Foto do Omarquinhos e da Camila">
+
+    <p>❤️ Uma lembrança especial ❤️</p>
+
+</div>
+
+<div class="texto">
+
+<p>Feliz aniversário, Kamilly! 🎉🎂</p>
+
+<p>Hoje é um dia muito especial, e eu não poderia deixar de te escrever algumas palavras. Quero que saiba o quanto sou grato pela sua amizade e por todos os momentos que compartilhamos. Você é uma pessoa muito importante para mim.</p>
+
+<p>Sinto muita saudade de você e das nossas conversas, risadas e lembranças. Sua alegria ilumina os lugares por onde passa, e você tem um brilho único que faz diferença na vida das pessoas ao seu redor.</p>
+
+<p>Você é uma menina incrível, muito querida e amada pelos seus amigos. Tenho certeza de que ainda tem muito a conquistar e crescer na vida, porque possui um coração enorme e uma forma especial de enxergar o mundo.</p>
+
+<p>Neste aniversário, desejo que você aproveite cada momento do seu dia, que seja cercada de felicidade, carinho e pessoas que te fazem bem.</p>
+
+<p>Agora você está entrando na vida adulta, uma nova fase cheia de oportunidades, aprendizados e conquistas. Que este novo ciclo seja repleto de realizações, experiências incríveis e muitos sonhos realizados.</p>
+
+<p>Não tenho palavras suficientes para descrever tudo o que você representa e o quanto você é especial. Apenas quero que saiba que desejo o melhor para você hoje e sempre.</p>
+
+<p>Feliz aniversário! Que Deus continue abençoando sua vida e iluminando seu caminho. ❤️</p>
+
+<div class="assinatura">
+Com carinho,<br>
+Omarquinhos 💌
+</div>
+
+</div>
+
+<button class="botao" onclick="voltar()">
+📮 Voltar para a caixa de correio
+</button>
+
+</div>
+
+<script>
+function voltar(){
+    localStorage.setItem("carta2","lida");
+    window.location.href = "caixa.html";
+}
+</script>
+
+</body>
+</html>

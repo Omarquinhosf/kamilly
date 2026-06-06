@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carta do Davi 💌</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:20px;
+
+    background:linear-gradient(
+        180deg,
+        #fff0f7,
+        #ffddec
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.carta{
+    width:100%;
+    max-width:700px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.15);
+}
+
+h1{
+    text-align:center;
+    color:#c04d82;
+    margin-bottom:25px;
+}
+
+.texto{
+    color:#444;
+    line-height:1.9;
+    font-size:1.05rem;
+}
+
+.texto p{
+    margin-bottom:18px;
+}
+
+.assinatura{
+    margin-top:25px;
+    text-align:right;
+    color:#c04d82;
+    font-weight:bold;
+    font-size:1.1rem;
+}
+
+.botao{
+    width:100%;
+    margin-top:30px;
+
+    padding:15px;
+
+    border:none;
+    border-radius:15px;
+
+    background:#c04d82;
+    color:white;
+
+    font-size:1rem;
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+.botao:hover{
+    background:#aa3d6f;
+}
+
+</style>
+</head>
+<body>
+
+<div class="carta">
+
+<h1>💌 Carta do Davi</h1>
+
+<div class="texto">
+
+<p>
+Feliz aniversário! 🎉🥳 Kamilly
+</p>
+
+<p>
+Que seu dia seja cheio de alegria, momentos especiais e muitas felicidades. Desejo que você tenha muita saúde, paz, sucesso e que todos os seus sonhos e objetivos possam se realizar.
+</p>
+
+<p>
+Que Deus continue abençoando sua vida, guiando seus passos e iluminando seu caminho em todos os momentos. Que Ele lhe conceda força para enfrentar os desafios e muitas bênçãos para celebrar as conquistas.
+</p>
+
+<p>
+Continue sendo essa pessoa incrível, gentil, bondosa e de coração tão bonito. Que você nunca perca esse sorriso no rosto que transmite alegria para quem está ao seu redor.
+</p>
+
+<div class="assinatura">
+Ass: Davi 💙
+</div>
+
+</div>
+
+<button class="botao" onclick="voltar()">
+📮 Voltar para a caixa de correio
+</button>
+
+</div>
+
+<script>
+
+function voltar(){
+
+    localStorage.setItem("carta1","lida");
+
+    window.location.href = "caixa.html";
+
+}
+
+</script>
+
+</body>
+</html>

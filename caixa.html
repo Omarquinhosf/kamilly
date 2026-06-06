@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Suas Cartas 💌</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    width:100vw;
+    height:100vh;
+    overflow:hidden;
+    font-family:Arial,sans-serif;
+
+    background:linear-gradient(
+        180deg,
+        #fff0f7 0%,
+        #ffe4f1 50%,
+        #ffd6eb 100%
+    );
+}
+
+/* DECORAÇÃO */
+
+.coracao{
+    position:fixed;
+    opacity:.15;
+    pointer-events:none;
+    font-size:3rem;
+}
+
+.c1{ top:10%; left:5%; }
+.c2{ top:55%; right:8%; }
+.c3{ bottom:10%; left:15%; }
+
+/* TÍTULOS */
+
+.titulo{
+    text-align:center;
+    margin-top:20px;
+    color:#b63f76;
+    font-size:2rem;
+    text-shadow:0 2px 10px rgba(255,255,255,.7);
+}
+
+.subtitulo{
+    text-align:center;
+    color:#8b5a75;
+    margin-top:8px;
+    margin-bottom:25px;
+}
+
+/* ÁREA DAS CARTAS */
+
+.correio{
+    position:relative;
+    width:100%;
+    height:calc(100vh - 120px);
+}
+
+/* CARTAS */
+
+.carta{
+    position:absolute;
+    transition:.3s;
+    cursor:pointer;
+    animation:flutuar 4s ease-in-out infinite;
+}
+
+.carta img{
+    width:220px;
+    display:block;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.carta:hover{
+    transform:scale(1.05);
+    z-index:999;
+}
+
+/* PRIMEIRA FILEIRA */
+
+#carta1{
+    top:4%;
+    left:3%;
+    transform:rotate(-6deg);
+}
+
+#carta2{
+    top:4%;
+    right:3%;
+    transform:rotate(6deg);
+}
+
+/* SEGUNDA FILEIRA */
+
+#carta3{
+    top:30%;
+    left:8%;
+    transform:rotate(-4deg);
+}
+
+#carta4{
+    top:30%;
+    right:8%;
+    transform:rotate(5deg);
+}
+
+/* TERCEIRA FILEIRA */
+
+#carta5{
+    top:58%;
+    left:5%;
+    transform:rotate(-5deg);
+}
+
+#carta6{
+    top:58%;
+    right:5%;
+    transform:rotate(4deg);
+}
+
+/* NOVA CARTA (ENZO) */
+
+#carta7{
+    top:82%;
+    left:50%;
+    transform:translateX(-50%) rotate(0deg);
+}
+
+/* ANIMAÇÃO SUAVE */
+
+@keyframes flutuar{
+    0%{ transform:translateY(0px); }
+    50%{ transform:translateY(-6px); }
+    100%{ transform:translateY(0px); }
+}
+
+/* DELAYS */
+
+#carta2{animation-delay:.5s;}
+#carta3{animation-delay:1s;}
+#carta4{animation-delay:1.5s;}
+#carta5{animation-delay:2s;}
+#carta6{animation-delay:2.5s;}
+#carta7{animation-delay:3s;}
+
+</style>
+</head>
+
+<body>
+
+<!-- DECORAÇÃO -->
+<div class="coracao c1">💖</div>
+<div class="coracao c2">🌸</div>
+<div class="coracao c3">💗</div>
+
+<!-- TÍTULOS -->
+<h1 class="titulo">💌 Suas Cartas 💌</h1>
+<p class="subtitulo">Toque em uma carta para abrir</p>
+
+<!-- CARTAS -->
+<div class="correio">
+
+    <a href="davi.html" class="carta" id="carta1">
+        <img src="davi.png" alt="Davi">
+    </a>
+
+    <a href="omarquinhos.html" class="carta" id="carta2">
+        <img src="omarquinhos.png" alt="Omarquinhos">
+    </a>
+
+    <a href="gallini.html" class="carta" id="carta3">
+        <img src="galloni.png" alt="Galloni">
+    </a>
+
+    <a href="bea.html" class="carta" id="carta4">
+        <img src="bea.png" alt="Bea">
+    </a>
+
+    <a href="raissinha.html" class="carta" id="carta5">
+        <img src="raissinha.png" alt="Raissinha">
+    </a>
+
+    <a href="bruna.html" class="carta" id="carta6">
+        <img src="carta juh.png" alt="Bruna">
+    </a>
+
+    <!-- ENZO -->
+    <a href="enzo.html" class="carta" id="carta7">
+        <img src="enzo.png" alt="Enzo">
+    </a>
+
+</div>
+
+</body>
+</html>

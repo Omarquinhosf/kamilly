@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carta da Raissinha 💌</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:20px;
+
+    background:linear-gradient(
+        180deg,
+        #fff0f7,
+        #ffddec
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.carta{
+    width:100%;
+    max-width:700px;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+/* TÍTULO */
+
+h1{
+    text-align:center;
+    color:#c04d82;
+    margin-bottom:25px;
+}
+
+/* POLAROID */
+
+.polaroid{
+    width:260px;
+    margin:0 auto 25px auto;
+    background:white;
+    padding:10px 10px 25px 10px;
+    border-radius:8px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transform:rotate(-3deg);
+}
+
+.polaroid img{
+    width:100%;
+    display:block;
+    border-radius:4px;
+}
+
+.polaroid p{
+    text-align:center;
+    margin-top:10px;
+    color:#666;
+    font-size:.9rem;
+}
+
+/* TEXTO */
+
+.texto{
+    color:#444;
+    line-height:1.9;
+    font-size:1.05rem;
+}
+
+.texto p{
+    margin-bottom:18px;
+}
+
+/* BOTÃO */
+
+.botao{
+    width:100%;
+    margin-top:25px;
+    padding:15px;
+    border:none;
+    border-radius:15px;
+    background:#c04d82;
+    color:white;
+    font-size:1rem;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.botao:hover{
+    background:#aa3d6f;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="carta">
+
+<h1>💌 Carta da Raissinha</h1>
+
+<div class="polaroid">
+<img src="WhatsAppR.jpeg" alt="Foto da Raissinha e Camila">
+<p>🤍 Nossa foto 🤍</p>
+</div>
+
+<div class="texto">
+
+<p>Feliz aniversário, Kamis! 🎂🤍</p>
+<p>Muitos anos de vida, muita paz, saúde e que Deus te abençoe sempre.</p>
+<p>Obrigada por cada momento juntas e por todas as lembranças.</p>
+<p>Saiba que você sempre pode contar comigo para tudo.</p>
+<p>Te amooo! 🤍</p>
+<p>Aproveita muito o seu dia, porque você merece toda felicidade do mundo.</p>
+<p>Que seja um aniversário incrível! 🎉✨</p>
+
+</div>
+
+<button class="botao" onclick="voltarECerrarCarta()">
+📮 Voltar para a caixa de correio
+</button>
+
+</div>
+
+<script>
+
+function voltarECerrarCarta(){
+
+    // marca a carta como lida (RAISSINHA = carta5)
+    let cartasOcultas = JSON.parse(localStorage.getItem("cartasOcultas")) || [];
+
+    if (!cartasOcultas.includes("carta5")) {
+        cartasOcultas.push("carta5");
+    }
+
+    localStorage.setItem("cartasOcultas", JSON.stringify(cartasOcultas));
+
+    // volta para a caixa de correio
+    window.location.href = "caixa.html";
+}
+
+</script>
+
+</body>
+</html>

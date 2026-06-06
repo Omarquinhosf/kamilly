@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carta do Galloni 💌</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:20px;
+
+    background:linear-gradient(
+        180deg,
+        #fff0f7,
+        #ffddec
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.carta{
+    width:100%;
+    max-width:700px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.15);
+}
+
+h1{
+    text-align:center;
+    color:#c04d82;
+    margin-bottom:25px;
+}
+
+.texto{
+    color:#444;
+    line-height:1.8;
+    font-size:1rem;
+}
+
+.texto p{
+    margin-bottom:18px;
+}
+
+.botao{
+    width:100%;
+    margin-top:25px;
+
+    padding:15px;
+
+    border:none;
+    border-radius:15px;
+
+    background:#c04d82;
+    color:white;
+
+    font-size:1rem;
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+.botao:hover{
+    background:#aa3d6f;
+}
+
+</style>
+</head>
+<body>
+
+<div class="carta">
+
+<h1>💌 Carta do Galloni</h1>
+
+<div class="texto">
+
+<p>
+Parabéns, Kamilly! 🎉🎂
+</p>
+
+<p>
+Hoje é um dia muito especial, porque comemoramos a sua vida e tudo de bom que você representa para as pessoas ao seu redor. Quero aproveitar este momento para te desejar um aniversário maravilhoso, cheio de alegria, felicidade, paz, amor, saúde e muitas bênçãos.
+</p>
+
+<p>
+Que Deus esteja sempre ao seu lado, guiando seus passos, protegendo você de todo mal e iluminando o seu caminho em cada decisão da sua vida. Que nunca faltem motivos para sorrir, sonhar e acreditar que coisas incríveis estão reservadas para o seu futuro.
+</p>
+
+<p>
+Sou muito grato por ter te conhecido na escola e por poder chamar você de amiga. Você é uma pessoa muito especial, que merece tudo de melhor que existe neste mundo. Sua amizade é algo que eu valorizo muito, e espero que você saiba o quanto é importante para todos que têm a sorte de conviver com você.
+</p>
+
+<p>
+Que este novo ciclo seja repleto de momentos felizes, conquistas, aprendizados, experiências inesquecíveis e muitos motivos para comemorar. Que todos os seus sonhos possam se realizar no momento certo e que você tenha força para superar qualquer dificuldade que aparecer pelo caminho.
+</p>
+
+<p>
+Desejo que seus estudos deem muito certo, que você alcance seus objetivos e que cada esforço feito hoje traga grandes resultados no futuro. Que sua família seja sempre muito abençoada e que o amor esteja presente em todos os dias da sua vida.
+</p>
+
+<p>
+Aproveite cada segundo do seu aniversário, sorria bastante, celebre muito e guarde lembranças especiais deste dia. Você merece todo o carinho, toda a felicidade e todas as coisas boas que a vida pode oferecer.
+</p>
+
+<p>
+Continue sendo essa pessoa incrível, simpática, divertida e especial que faz diferença na vida de tantas pessoas.
+</p>
+
+<p>
+❤️ Feliz aniversário, Kamilly! Que este seja apenas mais um de muitos anos repletos de saúde, paz, amor, felicidade, sucesso, prosperidade e conquistas. Que Deus abençoe sua vida hoje, amanhã e sempre. Aproveite muito o seu dia, porque ele é todo seu. Parabéns! 🎂🎉
+</p>
+
+</div>
+
+<button class="botao" onclick="voltar()">
+📮 Voltar para a caixa de correio
+</button>
+
+</div>
+
+<script>
+
+function voltar(){
+
+    localStorage.setItem("carta3","lida");
+
+    window.location.href = "caixa.html";
+
+}
+
+</script>
+
+</body>
+</html>

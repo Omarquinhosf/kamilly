@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carta do Enzo 💌</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:20px;
+
+    background:linear-gradient(180deg,#fff0f7,#ffddec);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.carta{
+    width:100%;
+    max-width:700px;
+
+    background:white;
+    padding:30px;
+
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+h1{
+    text-align:center;
+    color:#c04d82;
+    margin-bottom:25px;
+}
+
+/* POLAROID */
+.polaroid{
+    width:270px;
+    max-width:90%;
+    margin:0 auto 25px auto;
+
+    background:white;
+    padding:10px 10px 25px;
+
+    border-radius:8px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+    transform:rotate(-2deg);
+}
+
+.polaroid img{
+    width:100%;
+    display:block;
+    border-radius:4px;
+}
+
+.polaroid p{
+    text-align:center;
+    margin-top:10px;
+    color:#666;
+    font-size:.9rem;
+}
+
+/* TEXTO */
+.texto{
+    color:#444;
+    line-height:1.9;
+    font-size:1.05rem;
+}
+
+.texto p{
+    margin-bottom:18px;
+}
+
+/* ASSINATURA */
+.assinatura{
+    margin-top:20px;
+    text-align:right;
+    color:#c04d82;
+    font-weight:bold;
+}
+
+/* BOTÃO */
+.botao{
+    width:100%;
+    margin-top:25px;
+
+    padding:15px;
+
+    border:none;
+    border-radius:15px;
+
+    background:#c04d82;
+    color:white;
+
+    font-size:1rem;
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+.botao:hover{
+    background:#aa3d6f;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="carta">
+
+<h1>💌 Carta do Enzo</h1>
+
+<div class="polaroid">
+
+    <img src="WhatsApp Image 2026-06-05 at 23.46.44.jpeg" alt="Foto do Enzo e da Tiana">
+
+    <p>🤎 Um momento especial 🤎</p>
+
+</div>
+
+<div class="texto">
+
+<p>Meu amor, minha princesa Tiana, minha pretinha 🤎</p>
+
+<p>
+Venho por meio desta carta declarar meu amor por ti. Você sabe que eu não escrevo desse jeito kkkk, mas era pra soar mais romântico. Brincadeiras à parte...
+</p>
+
+<p>
+Nesse novo ciclo que se inicia na sua vida, eu não quero que seja apenas uma data comemorativa, mas sim um marco na sua história.
+</p>
+
+<p>
+Agora que você está se tornando adulta de verdade — embora, pra mim, você já seja há muito tempo — me admira ver como, mesmo depois de tudo que você passou, você manteve a cabeça erguida e nunca desistiu.
+</p>
+
+<p>
+Mesmo enfrentando dificuldades, você sempre ajudou as pessoas ao seu redor. Isso é uma das coisas que mais me orgulham em você.
+</p>
+
+<p>
+Quero que nesse novo ano da sua vida você continue sendo essa garota incrível que você é. Quero que saiba que eu sempre vou estar do seu lado, te apoiando em tudo.
+</p>
+
+<p>
+Você nunca vai estar sozinha, sempre vai ter pessoas que te amam e estão com você.
+</p>
+
+<p>
+Aproveita muito o seu dia, meu amor. Te amo mil milhões 🤎
+</p>
+
+<p>
+Sou seu fã número 1. Desculpa se escrevi muito ou não fui tão bom com as palavras kkkk.
+</p>
+
+<p>Te amo muito 🤎🤎</p>
+
+<div class="assinatura">
+Com carinho,<br>
+Enzo 💌
+</div>
+
+</div>
+
+<button class="botao" onclick="voltar()">
+📮 Voltar para a caixa de correio
+</button>
+
+</div>
+
+<script>
+function voltar(){
+    localStorage.setItem("carta5","lida");
+    window.location.href = "caixa.html";
+}
+</script>
+
+</body>
+</html>
